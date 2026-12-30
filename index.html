@@ -1,0 +1,250 @@
+<!doctype html>
+<!-- Déclare la langue principale du document pour l'accessibilité (lecteurs d'écran) et le SEO -->
+<html lang="fr">
+
+<head>
+  <!-- Encodage des caractères (indispensable pour les accents français) -->
+  <meta charset="utf-8">
+  <!-- Rend la page responsive en adaptant la largeur à celle de l'écran -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Livia Acuna — Portfolio création numérique, audiovisuel et graphisme</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Métadonnées SEO et Open Graph (aperçu quand on partage le lien sur les réseaux) -->
+  <meta name="description"
+    content="Portfolio de Livia Acuna, étudiante en BUT MMI (création numérique) : audiovisuel, graphisme, UI/UX. En recherche de stage.">
+  <meta property="og:title" content="Livia Acuna — Portfolio">
+  <meta property="og:description" content="Création numérique, audiovisuel et graphisme.">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="assets/Logo-Livia-Acuna.webp">
+  <!-- preconnect accélère le chargement de la police Google Fonts -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,700;0,800;0,900;1,700;1,900&display=swap"
+    rel="stylesheet">
+
+  <!-- Données structurées JSON-LD : aide Google à comprendre qui est la propriétaire du site (corrigé) -->
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "Person", "name": "Livia Acuna", "jobTitle": "Étudiante en création numérique", "email": "mailto:livia.acuna.pro@gmail.com"}
+  </script>
+</head>
+
+<body>
+  <!-- EN-TÊTE FIXE (sticky) -->
+  <header>
+    <!-- .wrap centre le contenu et limite sa largeur ; aria-label décrit le menu pour l'accessibilité -->
+    <nav class="wrap" aria-label="Navigation principale">
+      <a class="logo" href="index.html">
+        <img src="assets/Logo-Livia-Acuna.webp" alt="" width="50" height="50">Livia Acuna
+      </a>
+      <ul>
+        <!-- aria-current="page" indique la page active (soulignée en rose en CSS) -->
+        <li><a href="index.html" aria-current="page">À propos</a></li>
+        <li><a href="projets.html">Mes projets</a></li>
+        <li><a href="contact.html">Me contacter</a></li>
+        <!-- target="_blank" ouvre le CV dans un nouvel onglet ; rel="noopener" sécurise ce lien externe -->
+        <li><a href="https://drive.google.com/file/d/12FvEw3RbnbAtr6zvTe9WE7o1s3itPnaT/view?usp=sharing" target="_blank"
+            rel="noopener">Mon CV</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="bandeau">En recherche de stage : 19 avril - 11 juin 2027</div>
+
+  <!-- CONTENU PRINCIPAL -->
+  <main id="accueil">
+    <!-- Section HERO : grille 2 colonnes (.duo) alignée verticalement (.hero) -->
+    <section class="wrap duo hero">
+      <div>
+        <h1>Livia Acuna</h1>
+        <p>Étudiante en création numérique</p>
+      </div>
+      <!-- fetchpriority="high" demande au navigateur de charger cette image en priorité -->
+      <img src="assets/Portrait-illustration.webp" alt="Portrait illustré de Livia Acuna" width="604" height="658"
+        fetchpriority="high">
+    </section>
+
+    <!-- Section PRÉSENTATION + PARCOURS -->
+    <div class="wrap duo">
+      <section>
+        <h2>Qui<br>suis-je ?</h2>
+        <p><strong>Livia Acuna — Créatrice Numérique, Audiovisuel &amp; Graphisme</strong></p>
+        <p>Touche-à-tout et passionnée par l’image sous toutes ses formes, j’explore aussi bien :</p>
+        <h3>La réalisation audiovisuelle</h3>
+        <ul>
+          <li>Divers courts-métrages (fiction et documentaire)</li>
+        </ul>
+        <h3>Le graphisme papier</h3>
+        <ul>
+          <li>Risographie</li>
+          <li>Bichromie</li>
+          <li>Édition</li>
+          <li>Affiches</li>
+        </ul>
+        <h3>Le graphisme digital</h3>
+        <ul>
+          <li>Design UI / UX</li>
+          <li>Création de logos et chartes graphiques</li>
+          <li>Direction artistique et visuels de jeux vidéo</li>
+        </ul>
+        <p style="margin-top:2rem">De la conception d’identités visuelles à la gestion de projets événementiels
+          (Festival de Carcassonne, association UTTOPIA), j’aime donner vie à des idées concrètes.</p>
+      </section>
+
+      <section>
+        <h2>Parcours</h2>
+        <!-- .ligne ajoute la barre verticale rose à gauche -->
+        <div class="ligne">
+          <h3>BUT (2025 - 2028)</h3>
+          <p><em>Métiers du multimédia et de l’internet, parcours création numérique</em></p>
+          <!-- .cartes crée la grille de vignettes "Polaroid" -->
+          <ul class="cartes">
+            <li><span>UI/UX Design</span></li>
+            <li><span>Design graphique</span></li>
+            <!-- &shy; (présent dans tes mots comme Dévelop­pement) est un tiret conditionnel qui ne s'affiche que si le mot doit être coupé en bout de ligne -->
+            <li><span>Dévelop­pement Web</span></li>
+            <li><span>Culture artistique et audio­visuelle</span></li>
+            <li><span>Économie de l’audio­visuel</span></li>
+            <li><span>Communi­cation Numérique</span></li>
+            <li><span>Marketing Digital</span></li>
+            <li><span>Gestion de projet</span></li>
+            <li><span>Écriture multimédia</span></li>
+          </ul>
+          <h3>BTS (2023 - 2025)</h3>
+          <p><em>Métiers de l’audiovisuel, option gestion de la production</em></p>
+          <ul class="cartes">
+            <li><span>Gestion de projets audio­visuels</span></li>
+            <li><span>Compta­bilité</span></li>
+            <li><span>Droit de l’audio­visuel</span></li>
+            <li><span>Culture artistique et audio­visuelle</span></li>
+            <li><span>Économie de l’audio­visuel</span></li>
+            <li><span>Numérique</span></li>
+          </ul>
+          <h3>BAC (2021 - 2023)</h3>
+          <p><em>Baccalauréat général, mention bien</em></p>
+          <p><strong>Spécialités</strong></p>
+          <ul class="cartes">
+            <li><span>LLCER (anglais)</span></li>
+            <li><span>Audio­visuel</span></li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <!-- Section OUTILS -->
+    <section class="wrap">
+      <h2>Palette<br>d’outils</h2>
+      <div class="outils">
+        <article>
+          <h3>Design &amp; création</h3>
+          <ul>
+            <li>Adobe InDesign</li>
+            <li>Adobe Illustrator</li>
+            <li>Adobe Photoshop</li>
+            <li>Figma</li>
+            <li>DaVinci Resolve</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Gestion de projet</h3>
+          <ul>
+            <li>Notion</li>
+            <li>Trello</li>
+            <li>Microsoft Excel</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Développement web</h3>
+          <ul>
+            <li>HTML5</li>
+            <li>CSS</li>
+            <li>Bootstrap</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section EXPÉRIENCE -->
+    <section class="wrap xp">
+      <h2>Expérience<br>professionnelle</h2>
+      <div class="ligne">
+        <article>
+          <p><strong>ÉTÉ 2025</strong><br>Service civique de 3 mois dans une mairie, près de Toulouse</p>
+          <h3>Design &amp; création</h3>
+          <ul>
+            <li><b>Création graphique</b> : conception d’affiches municipales (design, couleurs, mise en page)</li>
+            <li><b>Création multimédia</b> : réalisation de vidéos explicatives dynamiques (montage et vulgarisation de
+              contenus pour les réseaux sociaux)</li>
+            <li><b>Identité visuelle</b> : application et respect de la charte graphique de la ville</li>
+          </ul>
+          <h3>Gestion de projet</h3>
+          <ul>
+            <li><b>Suivi de projet</b> : gestion des différentes versions de supports, intégration des retours jusqu’au
+              rendu final</li>
+            <li><b>Communication publique</b> : analyse des besoins de la collectivité et adaptation des messages
+              pédagogiques pour cibler un public surtout jeune</li>
+          </ul>
+        </article>
+        <article style="margin-top:3rem">
+          <p><strong>ÉTÉ 2024</strong><br>Stage en tant qu’assistante du régisseur - théâtre &amp; festival de
+            Carcassonne</p>
+          <h3>Design &amp; création</h3>
+          <ul>
+            <li><b>Création graphique</b> : création de plans d’accès pour les différents lieux du festival
+              (signalétique / repérage)</li>
+          </ul>
+          <h3>Gestion de projet</h3>
+          <ul>
+            <li><b>Suivi de production &amp; exploitation</b> : gestion des plannings (répétitions, balances, montages
+              et démontages / turn-over)</li>
+            <li><b>Analyse technique</b> : lecture, vérification et mise à jour des fiches techniques des artistes (son,
+              lumière, plateau, loges)</li>
+            <li><b>Logistique événementielle</b> : accueil des artistes et des techniciens, gestion des transports, des
+              navettes et des déplacements inter-sites.</li>
+            <li><b>Coordination &amp; pilotage</b> : création et mise à jour de tableaux de programmation, de contacts,
+              de besoins en loges et de plannings techniques sur Excel</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIED DE PAGE -->
+  <footer id="contact">
+    <div class="wrap">
+      <div class="duo">
+        <div>
+          <p><strong><em>Par ici pour me contacter !</em></strong></p>
+          <p><a href="mailto:livia.acuna.pro@gmail.com">livia.acuna.pro@gmail.com</a></p>
+        </div>
+        <ul>
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#">GitHub</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+        </ul>
+      </div>
+      <small>© 2026 Livia Acuna — Tous droits réservés · <a href="mentions-legales.html">Mentions légales</a></small>
+    </div>
+  </footer>
+
+  <!-- Script d'animation au défilement (IntersectionObserver) -->
+  <script>
+    /* Vérifie si le navigateur supporte IntersectionObserver (détecteur d'apparition à l'écran) */
+    if ('IntersectionObserver' in window) {
+      /* Ajoute la classe .js sur <html> : sans JS, les éléments restent visibles (sécurité) */
+      document.documentElement.classList.add('js');
+      /* Crée un observateur qui ajoute la classe .vu dès que l'élément entre à l'écran, puis cesse de l'observer (unobserve) */
+      const io = new IntersectionObserver(entries => entries.forEach(e => {
+        if (e.isIntersecting) {e.target.classList.add('vu'); io.unobserve(e.target);}
+      }));
+      /* Cible toutes les grilles de cartes et les articles (outils, projets) pour les animer */
+      document.querySelectorAll('.cartes, .outils article, .carte-projet').forEach(el => {
+        el.classList.add('apparait'); io.observe(el);
+      });
+    }
+  </script>
+</body>
+
+</html>

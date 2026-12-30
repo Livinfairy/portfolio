@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mes projets — Livia Acuna</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Découvrez les courts-métrages et projets de graphisme de Livia Acuna.">
+    <link rel="icon" href="assets/Logo-Livia-Acuna.webp">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,700;0,800;0,900;1,700;1,900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- En-tête commun (aria-current déplacé sur "Mes projets") -->
+    <header>
+        <nav class="wrap" aria-label="Navigation principale">
+            <a class="logo" href="index.html"><img src="assets/Logo-Livia-Acuna.webp" alt="" width="50"
+                    height="50">Livia
+                Acuna</a>
+            <ul>
+                <li><a href="index.html">À propos</a></li>
+                <li><a href="projets.html" aria-current="page">Mes projets</a></li>
+                <li><a href="contact.html">Me contacter</a></li>
+                <li><a href="https://drive.google.com/file/d/12FvEw3RbnbAtr6zvTe9WE7o1s3itPnaT/view?usp=sharing"
+                        target="_blank" rel="noopener">Mon CV</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="bandeau">En recherche de stage : 19 avril - 11 juin 2027</div>
+
+    <main class="wrap">
+        <section>
+            <div class="titre-page">
+                <h1>Mes projets</h1>
+            </div>
+
+            <!-- Grille responsive de 6 cartes projets -->
+            <div class="grille-projets">
+                <!-- Projet 1 -->
+                <article class="carte-projet">
+                    <img src="assets/plus-un-mot.webp" alt="Affiche du court-métrage Plus un mot">
+                    <p class="categorie">Court métrage</p>
+                    <h2>Plus un mot</h2>
+                    <p>Court métrage réalisé pour le festival <em>Tous en short</em>, en 2023</p>
+                    <a class="btn" href="plus-un-mot.html">En voir plus</a>
+                </article>
+
+                <!-- Projet 2 -->
+                <article class="carte-projet">
+                    <img src="assets/du-vert-dans-le-gris.webp" alt="Image tirée du court-métrage Du vert dans le gris">
+                    <p class="categorie">Court métrage</p>
+                    <h2>Du vert dans le gris</h2>
+                    <p>Court métrage de docu-fiction, réalisé en 2024<br>Thème imposé : “le mouvement”</p>
+                    <a class="btn" href="#">En voir plus</a>
+                </article>
+
+                <!-- Projet 3 -->
+                <article class="carte-projet">
+                    <img src="assets/la-piece-manquante.webp" alt="Titre du court-métrage La pièce manquante">
+                    <p class="categorie">Court métrage</p>
+                    <h2>La pièce manquante</h2>
+                    <p>Court métrage de fiction, réalisé en 2025, sur le thème de l’alzheimer</p>
+                    <a class="btn" href="#">En voir plus</a>
+                </article>
+
+                <!-- Projet 4 -->
+                <article class="carte-projet">
+                    <img src="assets/risographie.webp" alt="Carte de vœux Bonne Année 2026 réalisée en risographie">
+                    <p class="categorie">Graphisme</p>
+                    <h2>Risographie</h2>
+                    <p>Création d’une carte de vœux à partir du thème “Conservatoire de musique”</p>
+                    <a class="btn" href="#">En voir plus</a>
+                </article>
+
+                <!-- Projet 5 -->
+                <article class="carte-projet">
+                    <img src="assets/mon-corps-mes-regles.webp" alt="Affiche Mon corps mes règles">
+                    <p class="categorie">Graphisme</p>
+                    <h2>Mon corps mes règles</h2>
+                    <p>Affiche interactive réalisée en une semaine pour sensibiliser aux menstruations</p>
+                    <a class="btn" href="#">En voir plus</a>
+                </article>
+
+                <!-- Projet 6 -->
+                <article class="carte-projet">
+                    <img src="assets/octo-plus.webp" alt="Logo noir et blanc de la marque Octo+">
+                    <p class="categorie">Graphisme</p>
+                    <h2>Octo+</h2>
+                    <p>Création d’un logo, pour une marque de sneakers éco-responsables</p>
+                    <a class="btn" href="#">En voir plus</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <div class="duo">
+                <div>
+                    <p><strong><em>Par ici pour me contacter !</em></strong></p>
+                    <p><a href="mailto:livia.acuna.pro@gmail.com">livia.acuna.pro@gmail.com</a></p>
+                </div>
+                <ul>
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">GitHub</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Facebook</a></li>
+                </ul>
+            </div>
+            <small>© 2026 Livia Acuna — Tous droits réservés · <a href="mentions-legales.html">Mentions
+                    légales</a></small>
+        </div>
+    </footer>
+
+    <script>
+        if ('IntersectionObserver' in window) {
+            document.documentElement.classList.add('js');
+            const io = new IntersectionObserver(entries => entries.forEach(e => {
+                if (e.isIntersecting) {e.target.classList.add('vu'); io.unobserve(e.target);}
+            }));
+            document.querySelectorAll('.carte-projet').forEach(el => {
+                el.classList.add('apparait'); io.observe(el);
+            });
+        }
+    </script>
+</body>
+
+</html>
